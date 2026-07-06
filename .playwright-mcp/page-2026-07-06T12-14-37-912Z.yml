@@ -1,0 +1,29 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e3]:
+    - generic [ref=f4e4]:
+      - text: Testimonials
+      - heading "Loved by teams who ship fast" [level=2] [ref=f4e5]
+      - paragraph [ref=f4e6]: Don't take our word for it — here's what customers say after switching.
+    - list [ref=f4e7]:
+      - listitem [ref=f4e8]:
+        - paragraph [ref=f4e9]: Switching over took an afternoon and paid for itself in the first week. Our team hasn't looked back since.
+        - generic [ref=f4e10]:
+          - generic [ref=f4e11]: SC
+          - generic [ref=f4e12]:
+            - paragraph [ref=f4e13]: Sarah Chen
+            - paragraph [ref=f4e14]: Product Manager, Acme Inc.
+      - listitem [ref=f4e15]:
+        - paragraph [ref=f4e16]: Support actually responds like they mean it. Every question we've had was answered same-day, no ticket queue.
+        - generic [ref=f4e17]:
+          - generic [ref=f4e18]: JP
+          - generic [ref=f4e19]:
+            - paragraph [ref=f4e20]: James Patel
+            - paragraph [ref=f4e21]: CTO, Northwind
+      - listitem [ref=f4e22]:
+        - paragraph [ref=f4e23]: We measured a 40% drop in time-to-ship after adopting this into our workflow. The numbers speak for themselves.
+        - generic [ref=f4e24]:
+          - generic [ref=f4e25]: MG
+          - generic [ref=f4e26]:
+            - paragraph [ref=f4e27]: Maria Gomez
+            - paragraph [ref=f4e28]: Operations Lead, Globex
+  - alert [ref=f4e29]

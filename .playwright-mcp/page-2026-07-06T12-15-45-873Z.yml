@@ -1,0 +1,55 @@
+- generic [active] [ref=f7e1]:
+  - generic [ref=f7e3]:
+    - generic [ref=f7e5]:
+      - heading "React Component Generator" [level=1] [ref=f7e7]
+      - generic [ref=f7e9]:
+        - generic [ref=f7e11]:
+          - img [ref=f7e13]
+          - paragraph [ref=f7e16]: Start a conversation to generate React components
+          - paragraph [ref=f7e17]: I can help you create buttons, forms, cards, and more
+        - generic [ref=f7e20]:
+          - textbox "Describe the React component you want to create..." [ref=f7e21]
+          - button [disabled] [ref=f7e22]:
+            - img [ref=f7e23]
+    - separator [ref=f7e26]
+    - generic [ref=f7e28]:
+      - generic [ref=f7e29]:
+        - tablist [ref=f7e31]:
+          - tab "Preview" [selected] [ref=f7e32]
+          - tab "Code" [ref=f7e33]
+        - generic [ref=f7e34]:
+          - button "Sign In" [ref=f7e35]
+          - button "Sign Up" [ref=f7e36]
+      - generic [ref=f7e40]:
+        - img [ref=f7e42]
+        - heading "Welcome to UI Generator" [level=3] [ref=f7e44]
+        - paragraph [ref=f7e45]: Start building React components with AI assistance
+        - paragraph [ref=f7e46]: Ask the AI to create your first component to see it live here
+  - generic [ref=f7e48]:
+    - generic [ref=f7e49]:
+      - text: Testimonials
+      - heading "Loved by teams who ship fast" [level=2] [ref=f7e50]
+      - paragraph [ref=f7e51]: Don't take our word for it — here's what customers say after switching.
+    - list [ref=f7e52]:
+      - listitem [ref=f7e53]:
+        - paragraph [ref=f7e54]: Switching over took an afternoon and paid for itself in the first week. Our team hasn't looked back since.
+        - generic [ref=f7e55]:
+          - generic [ref=f7e56]: SC
+          - generic [ref=f7e57]:
+            - paragraph [ref=f7e58]: Sarah Chen
+            - paragraph [ref=f7e59]: Product Manager, Acme Inc.
+      - listitem [ref=f7e60]:
+        - paragraph [ref=f7e61]: Support actually responds like they mean it. Every question we've had was answered same-day, no ticket queue.
+        - generic [ref=f7e62]:
+          - generic [ref=f7e63]: JP
+          - generic [ref=f7e64]:
+            - paragraph [ref=f7e65]: James Patel
+            - paragraph [ref=f7e66]: CTO, Northwind
+      - listitem [ref=f7e67]:
+        - paragraph [ref=f7e68]: We measured a 40% drop in time-to-ship after adopting this into our workflow. The numbers speak for themselves.
+        - generic [ref=f7e69]:
+          - generic [ref=f7e70]: MG
+          - generic [ref=f7e71]:
+            - paragraph [ref=f7e72]: Maria Gomez
+            - paragraph [ref=f7e73]: Operations Lead, Globex
+  - alert [ref=f7e74]
